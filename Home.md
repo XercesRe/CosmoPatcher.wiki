@@ -36,22 +36,6 @@ init.py – Runs main program.
 tester.py – starts the beta testing environment.
 
 
-
-
-
-# The Structure:
-ㅤ
-CosmoPatcher/
-│
-├── pre-init.bat    # Initial batch launcher script
-├── init.py         # Main program execution script
-├── tester.py       # Beta testing environment script
-└── README.md       # Project overview
-
-
-
-
-
 # References:
 
 This is the COSMOTE Connect 3G software:

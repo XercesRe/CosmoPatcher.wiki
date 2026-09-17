@@ -40,6 +40,7 @@ tester.py – starts the beta testing environment.
 
 
 # The Structure:
+ㅤ
 CosmoPatcher/
 │
 ├── pre-init.bat    # Initial batch launcher script

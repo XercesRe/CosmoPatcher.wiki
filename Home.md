@@ -2,7 +2,7 @@ Welcome to the CosmoPatcher Wiki!
 
 CosmoPatcher (originally Cosmote3GCPatcher) is a utility for the Romanian version of COSMOTE Connect 3G. It also allows users to bypass dead servers by routing connections over Wi-Fi instead of COSMOTE’s dead infrastructure.
 
-[!NOTE]
+[*NOTE*]
 This project is a work in progress (WIP) and is built strictly for the Romanian version of COSMOTE Connect 3G modems. A Greek modem version will be planned in the future, when hardware is acquired.
 
 # Requirements:

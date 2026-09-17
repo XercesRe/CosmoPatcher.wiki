@@ -5,7 +5,7 @@ CosmoPatcher (originally Cosmote3GCPatcher) is a utility for the Romanian versio
 [!NOTE]
 This project is a work in progress (WIP) and is built strictly for the Romanian version of COSMOTE Connect 3G modems. A Greek modem version will be planned in the future, when hardware is acquired.
 
-Requirements:
+# Requirements:
 Before you run CosmoPatcher, make sure you have the following ready:
 
 Python: Installed and added to your system PATH.
@@ -15,7 +15,7 @@ COSMOTE Connect 3G: Installation of the application/modem software for the targe
 
 
 
-Optional Tools:
+# Optional Tools:
 
 Frida: Optional; recommended for advanced patching/nonpatchers.
 
@@ -24,7 +24,7 @@ pyserial: Optional alternative. (Note: pyserial is generally frowned upon if you
 
 
 
-CosmoPatcher usage guide:
+# CosmoPatcher usage guide:
 Install Files: Download and extract all files from the repo to your local machine.
 
 Start the pre-init.bat file from the project root directory.
@@ -39,7 +39,7 @@ tester.py – starts the beta testing environment.
 
 
 
-The Structure:
+# The Structure:
 CosmoPatcher/
 │
 ├── pre-init.bat    # Initial batch launcher script
@@ -51,7 +51,7 @@ CosmoPatcher/
 
 
 
-References:
+# References:
 
 This is the COSMOTE Connect 3G software:
 <img width="852" height="598" alt="Screenshot 2026-09-17 163150" src="https://github.com/user-attachments/assets/a2c89840-67a2-4503-8c46-396b31612525" />
